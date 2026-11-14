@@ -1,7 +1,5 @@
-Searching DEVSIM_MATH_LIBS="libopenblas.dylib:liblapack.dylib:libblas.dylib"
-Loading "libopenblas.dylib": ALL BLAS/LAPACK LOADED
-Skipping liblapack.dylib
-Skipping libblas.dylib
+Searching DEVSIM_MATH_LIBS="/opt/homebrew/Cellar/openblas/0.3.34/lib/libopenblas.dylib"
+Loading "/opt/homebrew/Cellar/openblas/0.3.34/lib/libopenblas.dylib": ALL BLAS/LAPACK LOADED
 loading UMFPACK 5.1 as direct solver
 contact2
  (region: MyRegion)

@@ -14,6 +14,7 @@ progname="\$0"
 curdir=\`dirname "\${progname}"\`
 export PYTHONHASHSEED=0
 # sequential speeds reduces over all testing time
+export DEVSIM_MATH_LIBS=/opt/homebrew/Cellar/openblas/0.3.34/lib/libopenblas.dylib
 export OMP_NUM_THREADS=1
 export PYTHONPATH="\${curdir}"/../${DEVSIM_LIB}
 python "\$@"
